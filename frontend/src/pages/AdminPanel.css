@@ -1,0 +1,90 @@
+.admin-page { padding-top: 90px; padding-bottom: 60px; }
+
+.admin-header {
+  display: flex; align-items: flex-start; justify-content: space-between;
+  flex-wrap: wrap; gap: 16px; margin-bottom: 28px;
+}
+.admin-header h1 { font-size: 2rem; font-weight: 800; margin-bottom: 4px; }
+.admin-header p { color: #64748B; }
+.seed-btn { font-size: 0.88rem; }
+
+.admin-tabs { display: flex; gap: 4px; padding: 6px; margin-bottom: 24px; }
+.admin-tab {
+  flex: 1; padding: 11px 16px; border: none; border-radius: 12px;
+  font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 500;
+  color: #475569; background: transparent; cursor: pointer; transition: all 0.2s;
+  white-space: nowrap;
+}
+.admin-tab:hover { background: rgba(37,99,235,0.06); color: #2563EB; }
+.admin-tab.active { background: #2563EB; color: white; font-weight: 600; }
+
+/* Dashboard Stats */
+.stats-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 20px; margin-bottom: 24px; }
+.stat-tile {
+  padding: 28px 20px; text-align: center;
+  border-top: 3px solid var(--accent, #2563EB) !important;
+}
+.st-icon { font-size: 2rem; margin-bottom: 8px; }
+.st-val { font-family: 'Sora', sans-serif; font-size: 1.8rem; font-weight: 800; color: var(--accent, #2563EB); margin-bottom: 4px; }
+.st-label { font-size: 0.82rem; color: #64748B; }
+
+.status-breakdown { padding: 28px; }
+.status-breakdown h2 { font-size: 1.1rem; font-weight: 700; margin-bottom: 20px; }
+.breakdown-grid { display: flex; flex-direction: column; gap: 14px; }
+.breakdown-item { display: flex; align-items: center; gap: 14px; }
+.breakdown-bar-wrap { flex: 1; height: 8px; background: rgba(99,179,237,0.15); border-radius: 50px; overflow: hidden; }
+.breakdown-bar { height: 100%; border-radius: 50px; transition: width 1s ease; min-width: 4px; }
+.breakdown-info { display: flex; align-items: center; gap: 12px; min-width: 140px; justify-content: flex-end; }
+.breakdown-label { font-size: 0.82rem; font-weight: 500; color: #475569; text-transform: capitalize; }
+.breakdown-val { font-family: 'Sora', sans-serif; font-weight: 700; font-size: 0.9rem; color: #0F172A; min-width: 24px; text-align: right; }
+
+/* Table */
+.admin-table-wrap { }
+.admin-table {
+  overflow-x: auto; padding: 0;
+  border-radius: 20px !important;
+}
+.admin-table table { width: 100%; border-collapse: collapse; }
+.admin-table th {
+  text-align: left; padding: 14px 20px;
+  font-family: 'Sora', sans-serif; font-size: 0.78rem; font-weight: 700;
+  color: #64748B; text-transform: uppercase; letter-spacing: 0.06em;
+  border-bottom: 1px solid rgba(99,179,237,0.15); white-space: nowrap;
+}
+.admin-table td {
+  padding: 14px 20px; font-size: 0.88rem; color: #0F172A;
+  border-bottom: 1px solid rgba(99,179,237,0.08); vertical-align: middle;
+}
+.admin-table tr:last-child td { border-bottom: none; }
+.admin-table tr:hover td { background: rgba(37,99,235,0.025); }
+
+.td-name { font-weight: 600; color: #0F172A; }
+.td-sub { font-size: 0.75rem; color: #94A3B8; margin-top: 2px; }
+
+.status-select {
+  background: rgba(255,255,255,0.8); border: 1.5px solid rgba(99,179,237,0.25);
+  border-radius: 8px; padding: 6px 10px; font-size: 0.82rem;
+  font-family: 'DM Sans', sans-serif; color: #0F172A; cursor: pointer;
+  outline: none;
+}
+.status-select:focus { border-color: #2563EB; }
+
+.table-empty { padding: 40px; text-align: center; color: #94A3B8; font-size: 0.9rem; }
+
+/* Add Doctor Form */
+.section-action { margin-bottom: 16px; }
+.add-form { padding: 28px; margin-bottom: 20px; }
+.add-form h2 { font-size: 1.2rem; font-weight: 700; margin-bottom: 20px; }
+.doctor-form { display: flex; flex-direction: column; gap: 16px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-label { font-family: 'Sora', sans-serif; font-size: 0.8rem; font-weight: 600; color: #374151; }
+
+@media (max-width: 900px) {
+  .stats-row { grid-template-columns: repeat(2,1fr); }
+  .admin-tabs { flex-wrap: wrap; }
+}
+@media (max-width: 640px) {
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+}
